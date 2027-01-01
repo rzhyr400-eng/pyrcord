@@ -1,0 +1,10 @@
+{
+  "id": "com.pyrcord.deletedvault",
+  "name": "PyrDeletedVault",
+  "version": "2.0.0",
+  "author": "ALPHA XK",
+  "description": "يحفظ الرسائل المحذوفة بلون أحمر مع ترويسة (محذوف) ولا تختفي من المحادثة أبداً، ويعمل حتى لو كنت خارج الديسكورد.",
+  "main": "index.js",
+  "permissions": ["storage", "ui", "background", "notifications"],
+  "minAppVersion": "359.24"
+}

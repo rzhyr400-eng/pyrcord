@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "autoShowInDmCall": true,
+  "autoShowInVoiceChannel": true,
+  "buttonLabel": "⏺ تسجيل",
+  "recordingLabel": "⏹ إيقاف التسجيل",
+  "buttonColor": "#dc2626",
+  "recordingColor": "#7f1d1d",
+  "mixUserAudio": true,
+  "mixRemoteAudio": true,
+  "captureScreenshareAudio": true,
+  "captureScreenshareVideo": true,
+  "outputFormat": "webm",
+  "saveToFolder": "PyrCord/Recordings",
+  "maxDurationMinutes": 180,
+  "showFloatingButton": true,
+  "floatingPosition": "top-right"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "com.pyrcord.msgtranslator",
+  "name": "PyrMsgTranslator",
+  "version": "1.0.0",
+  "author": "ALPHA XK",
+  "description": "يراقب الرسائل الأجنبية والاختصارات الشبابية مثل idc/tbh/ngl، ويزرع زر ترجمة فوق الكلام يترجمه للعربي عند الضغط.",
+  "main": "index.js",
+  "permissions": ["ui", "storage", "messages", "dom", "network"],
+  "minAppVersion": "356.11"
+}

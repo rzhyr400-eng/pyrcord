@@ -1,0 +1,10 @@
+{
+  "id": "com.pyrcord.voicerecorder",
+  "name": "PyrVoiceRecorder",
+  "version": "1.0.0",
+  "author": "ALPHA XK",
+  "description": "يسجل المكالمات الصوتية بالكامل: صوتك + صوت الطرف الثاني + مشاركة الشاشة. يظهر زر تسجيل أحمر عائم تلقائياً عند الدخول لمكالمة خاصة أو قناة صوتية.",
+  "main": "index.js",
+  "permissions": ["ui", "voice", "storage", "audio", "screenshare", "dom"],
+  "minAppVersion": "359.24"
+}

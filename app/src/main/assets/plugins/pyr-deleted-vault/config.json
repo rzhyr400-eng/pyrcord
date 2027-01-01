@@ -1,0 +1,10 @@
+{
+  "color": "#dc2626",
+  "deletedLabel": "🗑️ محذوف",
+  "strike": false,
+  "persistAcrossRestart": true,
+  "catchWhenOffline": true,
+  "maxCache": 50000,
+  "warnOnLocalDelete": true,
+  "soundOnCatch": false
+}

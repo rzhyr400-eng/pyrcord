@@ -1,0 +1,10 @@
+{
+  "id": "com.pyrcord.fileguard",
+  "name": "PyrFileGuard",
+  "version": "1.0.0",
+  "author": "ALPHA XK",
+  "description": "يفحص أي ملف يوصلك في الديسكورد: يكشف الملفات الملغومة، أوامر الفورمات، أدوات التجسس، والـ payloads الخطيرة. يحذّر أو يمنع التحميل.",
+  "main": "index.js",
+  "permissions": ["messages", "files", "storage", "ui", "network", "notifications"],
+  "minAppVersion": "359.24"
+}

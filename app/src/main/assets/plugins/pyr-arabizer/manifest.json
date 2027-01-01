@@ -1,0 +1,10 @@
+{
+  "id": "com.pyrcord.arabizer",
+  "name": "PyrArabizer",
+  "version": "1.0.0",
+  "author": "ALPHA XK",
+  "description": "يترجم واجهة الديسكورد بالكامل من الإنجليزية إلى العربية، مع ترجمة شروح البلوقنات وكل النصوص الظاهرة في الواجهة.",
+  "main": "index.js",
+  "permissions": ["ui", "storage", "dom", "locale"],
+  "minAppVersion": "359.24"
+}

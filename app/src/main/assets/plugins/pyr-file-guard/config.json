@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "autoScan": true,
+  "scanOnReceive": true,
+  "scanBeforeDownload": true,
+  "blockDownloadOnThreat": true,
+  "showVerdict": true,
+  "showDetails": true,
+  "strictMode": false,
+  "maxFileSizeMB": 100,
+  "notifyOnThreat": true,
+  "soundAlert": true
+}

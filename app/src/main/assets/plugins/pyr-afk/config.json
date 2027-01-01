@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "longPressMs": 700,
+  "buttonLabel": "AFK",
+  "buttonColor": "#2563eb",
+  "targetVoiceChannelId": "",
+  "muteOnAfk": true,
+  "deafenOnAfk": true
+}

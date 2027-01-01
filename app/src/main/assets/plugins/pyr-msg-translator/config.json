@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "autoDetect": true,
+  "targetLang": "ar",
+  "buttonText": "🌐 ترجمة",
+  "buttonPosition": "above",
+  "cacheTranslations": true,
+  "expandAbbreviations": true,
+  "minLength": 2,
+  "skipArabic": true,
+  "translateOwnMessages": false
+}

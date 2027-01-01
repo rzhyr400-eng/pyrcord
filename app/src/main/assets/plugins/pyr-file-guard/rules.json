@@ -1,0 +1,48 @@
+{
+  "extensions": {
+    "malicious": [".exe", ".scr", ".bat", ".cmd", ".com", ".pif", ".vbs", ".vbe", ".js", ".jse", ".wsf", ".wsh", ".ps1", ".msi", ".lnk", ".hta", ".reg", ".cpl", ".jar", ".apk"],
+    "suspicious": [".zip", ".rar", ".7z", ".iso", ".img", ".doc", ".docm", ".xls", ".xlsm", ".pdf", ".rtf", ".html", ".htm"],
+    "safe": [".txt", ".md", ".png", ".jpg", ".jpeg", ".gif", ".mp4", ".mp3", ".ogg", ".json", ".csv"]
+  },
+  "patterns": [
+    {"regex": "rm\\s+-rf\\s+/", "severity": "critical", "label": "Linux فورمات"},
+    {"regex": "format\\s+[a-zA-Z]:", "severity": "critical", "label": "Windows فورمات"},
+    {"regex": "del\\s+/[sfq].*\\*", "severity": "critical", "label": "Windows حذف كلي"},
+    {"regex": "shutdown\\s+/[sr]", "severity": "high", "label": "إيقاف النظام"},
+    {"regex": "dd\\s+if=.*of=/dev/", "severity": "critical", "label": "نسخ على القرص الصلب"},
+    {"regex": "mkfs\\.", "severity": "critical", "label": "تهيئة قرص"},
+    {"regex": "net\\s+user\\s+.*\\/add", "severity": "high", "label": "إضافة مستخدم"},
+    {"regex": "net\\s+localgroup\\s+administrators", "severity": "high", "label": "إضافة للأدمن"},
+    {"regex": "reg\\s+add\\s+.*Run", "severity": "high", "label": "تعديل Run key"},
+    {"regex": "powershell\\s+-enc", "severity": "high", "label": "PowerShell مشفر"},
+    {"regex": "powershell\\s+-e\\s+[A-Za-z0-9+/=]+", "severity": "high", "label": "PowerShell مشفر"},
+    {"regex": "certutil\\s+-urlcache", "severity": "high", "label": "تحميل خفي"},
+    {"regex": "bitsadmin\\s+/transfer", "severity": "high", "label": "تحميل خفي"},
+    {"regex": "mshta\\s+http", "severity": "high", "label": "تشغيل HTA"},
+    {"regex": "wscript.*\\.vbs", "severity": "high", "label": "VBS خبيث"},
+    {"regex": "CreateObject\\(\"WScript\\.Shell\"\\)", "severity": "high", "label": "WScript shell"},
+    {"regex": "CreateObject\\(\"Shell\\.Application\"\\)", "severity": "high", "label": "Shell app"},
+    {"regex": "eval\\(atob\\(", "severity": "medium", "label": "JS مشفر"},
+    {"regex": "eval\\(\\s*unescape", "severity": "medium", "label": "JS مشفر"},
+    {"regex": "document\\.cookie\\s*=", "severity": "medium", "label": "سرقة كوكيز"},
+    {"regex": "fetch\\(['\"]https?://[^'\"]*\\/login", "severity": "medium", "label": "إرسال بيانات"},
+    {"regex": "navigator\\.clipboard\\.readText", "severity": "medium", "label": "قراءة الحافظة"},
+    {"regex": "getUserMedia", "severity": "medium", "label": "الوصول للكاميرا/المايك"},
+    {"regex": "navigator\\.geolocation\\.getCurrentPosition", "severity": "medium", "label": "الوصول للموقع"},
+    {"regex": "XMLHttpRequest", "severity": "low", "label": "طلب HTTP"},
+    {"regex": "discord\\.com/api/webhooks/", "severity": "high", "label": "إرسال لويب هوك"},
+    {"regex": "https?://[^\\s'\"]+\\?(token|auth|session)=", "severity": "high", "label": "تسريب توكن"},
+    {"regex": "keylog|keylogger|keylog\\.log", "severity": "high", "label": "كيلوغر"},
+    {"regex": "stealer|grabber", "severity": "high", "label": "ستيلر"},
+    {"regex": "wallet|seed.?phrase|mnemonic", "severity": "high", "label": "محفظة عملات"},
+    {"regex": "DDoS|flood|syn.?flood", "severity": "medium", "label": "هجوم حجب"},
+    {"regex": "rat|reverse.?shell|bind.?shell", "severity": "high", "label": "RAT"}
+  ],
+  "heuristics": {
+    "entropyThreshold": 7.2,
+    "doubleExtension": true,
+    "hiddenFiles": true,
+    "suspiciousSizeKB": 40,
+    "zipBombThreshold": 500
+  }
+}

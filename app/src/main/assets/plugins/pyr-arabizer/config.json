@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "sourceLang": "en",
+  "targetLang": "ar",
+  "direction": "rtl",
+  "translatePlaceholders": true,
+  "translateContextMenus": true,
+  "translateSettings": true,
+  "translatePlugins": true,
+  "translateUserContent": false,
+  "cacheSize": 20000,
+  "liveTranslateNewText": true,
+  "fallbackToEnglish": true
+}

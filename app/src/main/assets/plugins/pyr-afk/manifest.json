@@ -1,0 +1,10 @@
+{
+  "id": "com.pyrcord.pyr-afk",
+  "name": "PyrAFK",
+  "version": "2.0.0",
+  "author": "ALPHA XK",
+  "description": "زر AFK بضغطة مطولة على الفويس: ينزلك داخل قناة صوتية محددة ويخليك AFK صامت.",
+  "main": "index.js",
+  "permissions": ["ui", "voice", "storage"],
+  "minAppVersion": "356.11"
+}
